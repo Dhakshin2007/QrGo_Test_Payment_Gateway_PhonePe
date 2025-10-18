@@ -1,0 +1,8 @@
+{
+  "name": "QrGo_Payment",
+  "description": "Trying to Integrate Payment Gateway",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
